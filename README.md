@@ -1,58 +1,58 @@
-<!--- Banner -->
-<div>
-  <img width="1940" height="1133" alt="banner GH" src="https://github.com/user-attachments/assets/09424ad3-efd2-4876-8097-72890674a327" />
-</div>
-
-<br />
-
-<!--- Details -->
-### About Me 😎
-
-- 🔭 I’m currently working on contribute to the community of Ruby Devs in Spanish, teaching and sharing content. (As well about another technologies 🙂)
-- 🌱 I’m currently learning Web 3, Smart Contracts - Blockchain, Cloud Native Arquitecture on AWS.
-- 👯 I’m looking to collaborate on Open Sources projects related to Music, Gen AI, Ruby, Python or JS.
-- 📫 How to reach me: [Check my website!](https://carlosleoncode.dev) or my [Linkedin](https://www.linkedin.com/in/carlosleoncode)
-- 🤓 Teaching about tech in spanish on [Youtube](https://www.youtube.com/channel/UCsPVYNJKlMnAdQyGe1CdgBA) and [Instagram](https://www.instagram.com/carlosleoncode/)
-- 🎶 Music Lover, DJ & Producer -> Check my [Youtube Channel](https://www.youtube.com/@woliware)
-- 💪 Gym Lover
-
-<br /> <br />
-
-<!-- Social Media -->
-<div align="center">
-  <a href="https://linktr.ee/carlosleoncode" target="_blank" style="margin: 0.5rem"> 
-    <img src="https://img.shields.io/badge/Linktree-212d3c?style=for-the-badge&logo=linktree&logoColor=white" alt="Linktree">
+<p align="center">
+  <a href="https://carlosleoncode.com/en">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-night.svg">
+      <img src="./assets/banner-day.svg" alt="CarlosLeonCode, software engineer focused on AI. A motorcycle rides through Bogotá past road signs with the names of his projects." width="100%">
+    </picture>
   </a>
-  <a href="https://www.linkedin.com/in/carlosleoncode" target="_blank" style="margin: 0.5rem"> 
-    <img src="https://img.shields.io/badge/linkedin-212d3c?style=for-the-badge&logo=linkedin&logoColor=white" alt="Linktree">
-  </a>
-    
-</div>
+</p>
 
-<br /> <br />
+<p align="center">
+  <a href="https://carlosleoncode.com/en">Website</a> ·
+  <a href="https://blog.carlosleoncode.com/">Blog</a> ·
+  <a href="https://www.linkedin.com/in/carlosleoncode/">LinkedIn</a>
+</p>
 
-<div align="center">
+I'm Carlos, a software engineer in Bogotá, Colombia. I build LLM agents and automations that connect to real systems, and I help companies work out where AI adds value and where it doesn't.
 
-![skills GH](https://github.com/user-attachments/assets/d1021be1-0788-4d77-aac1-6d4ae65ca931)
+I also build my own products and open source tools, and teach software and AI in Spanish on [YouTube](https://www.youtube.com/@carlosleoncode).
 
-</div>
+**🏆 1st place, Best AI Agent** at the AI Hackathon, Colombia Tech Week 2025.
 
+## Open source
 
-<div align="center" >
-  
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=carlosleoncode&show_icons=true)
+- 🛡️ [**clckernel**](https://github.com/carlosleoncode/clckernel): guardrails for AI coding agents, in any repo.
+- 📝 [**AnswerOnce**](https://github.com/carlosleoncode/answerOnce): autofills job applications from files on your own disk.
+- 🧙‍♂️ [**Bash Wizardry**](https://github.com/carlosleoncode/bash-wizardry): short commands for Git, Node.js, Docker and Rails.
+- 📇 [**CLC Agenda**](https://github.com/carlosleoncode/clc-agenda): exports your WhatsApp Web contacts to Google Contacts, vCard or CSV.
+- ⚡ [**Harry Potter Open API**](https://github.com/carlosleoncode/Harry-Potter-Open-API): free REST API with Harry Potter characters.
 
-</div>
+## Products
 
-<div align="center">
-  
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=carlosleoncode&size_weight=0.5&count_weight=0.5&langs_count=9)
+- 📸 [**CaptuFlow**](https://captuflow.com): capture, annotate and edit screenshots in your browser.
+- 🔗 [**Watextly**](https://watextly.com): WhatsApp links and QR codes that show where your customers come from.
+- 🎯 [**Alcompás**](https://alcompas.carlosleoncode.com): yearly goals, solo or as a couple, stored on your own computer. Free to use.
 
-</div>
+## Stack
 
-### ☕ Support My Work
+| Area | Tools |
+| --- | --- |
+| **AI** | LLM agents, MCP, LangChain, OpenRouter, Whisper |
+| **Languages** | Python, TypeScript, Ruby |
+| **Web** | Next.js, Ruby on Rails |
+| **Data and tools** | Supabase, PostgreSQL, Docker |
+| **Cloud** | AWS, Google Cloud, Vercel, Netlify |
 
-If my projects or content bring you value, you can support me here:
+## My channels
 
-[![☕ Support on Ko-fi](https://img.shields.io/badge/Support%20My%20Work%20on%20Ko--fi-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/carlosleoncode)
+- 💻 [**CarlosLeonCode**](https://www.youtube.com/@carlosleoncode): software and AI, in Spanish.
+- 🎧 [**Carlo GroFreq**](https://www.youtube.com/@carlo_grofreq): my DJ sets and productions, tech house and minimal.
+- 🎮 [**SoyElDever**](https://www.youtube.com/@SoyElDever): gaming and streaming.
 
+## Let's connect
+
+- 💼 [**LinkedIn**](https://www.linkedin.com/in/carlosleoncode/): the best place to reach me if you want to audit, build or improve an AI system.
+- 📷 [**Instagram**](https://www.instagram.com/carlosleoncode/)
+- 🎵 [**TikTok**](https://www.tiktok.com/@carlosleoncode)
+
+If my work is useful to you, you can [support it on Ko-fi](https://ko-fi.com/carlosleoncode) ☕
